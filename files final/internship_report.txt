@@ -1,0 +1,63 @@
+# INTERNSHIP PIPELINE REPORT
+
+## SUMMARY
+- Total listings found: 6
+- Shortlisted (score 65+): 3
+- Recommended for outreach: 3
+
+## SHORTLISTED OPPORTUNITIES
+
+For each shortlisted company (ranked 1 to N):
+
+| Rank | Company | Role | Fit Score | Outreach Decision | Reason |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Zerodha | Intern - Financial Planning and Analysis | 73 | REACH OUT | Strong programming skills in Python and experience with data analysis and machine learning make them a good fit for financial planning and analysis. |
+| 2 | KFin Technologies | Intern - Financial Planning and Analysis | 73 | REACH OUT | Similar to Opportunity 4, the candidate's programming skills in Python and experience with data analysis and machine learning make them a good fit for financial planning and analysis. |
+| 3 | Invest India | Intern - Investment Analysis | 68 | REACH OUT | The candidate has a good foundation in programming languages and data analysis tools, which could be useful in investment analysis. |
+
+## PERSONALIZED COLD EMAILS
+
+### Company 1: Zerodha
+
+Subject Line: Contributing to India's Largest Online Trading Platform
+
+Dear [Hiring Manager's Name],
+
+I've been following Zerodha's growth as one of the largest online trading platforms in India, with over 10 million customers. As someone with experience in data analysis and machine learning, I believe my skills could be valuable in supporting the development of financial planning and analysis tools.
+
+Would you be willing to discuss potential internship opportunities at Zerodha?
+
+Best regards,
+[Your Name]
+
+Specific Company Detail: Zerodha is one of the largest online trading platforms in India, with over 10 million customers.
+
+### Company 2: KFin Technologies
+
+Subject Line: Contributing to Financial Services and Fintech Solutions
+
+Dear [Hiring Manager's Name],
+
+I've been following KFin Technologies' provision of financial services and fintech solutions to banks and financial institutions. As someone with a strong background in programming languages and data analysis tools, I believe my skills could be valuable in supporting the development of innovative fintech solutions.
+
+Would you be willing to discuss potential internship opportunities at KFin Technologies?
+
+Best regards,
+[Your Name]
+
+Specific Company Detail: KFin Technologies is a leading provider of financial services and fintech solutions to banks and financial institutions.
+
+### Company 3: Invest India
+
+Subject Line: Exploring Opportunities in Investment Analysis
+
+Dear [Hiring Manager's Name],
+
+I came across Invest India's efforts to attract foreign investment into India, and I'm impressed by the government-backed initiative. As someone with a strong foundation in programming languages and data analysis tools, I believe my skills could be valuable in supporting your team's investment analysis work.
+
+Would you be open to a 15-minute call to discuss how my skills might align with Invest India's goals?
+
+Best regards,
+[Your Name]
+
+Specific Company Detail: Invest India is a government-backed investment promotion agency that aims to attract foreign investment into India.

@@ -1,0 +1,126 @@
+internship_search_task:
+  description: >
+    Search for internship opportunities matching the following preferences:
+    - Domain: {domain}
+    - Location: {location}
+    - Role type: {role_type}
+    Search on Wellfound (wellfound.com/jobs), Internshala (internshala.com),
+    and Google Jobs. Use search queries like "{domain} internship {location}"
+    and "{role_type} intern {location} 2024 2025".
+    Return a list of 6 to 10 real, verifiable internship listings.
+    For each listing include: company name, role title, location, platform,
+    and the direct URL to apply.
+  expected_output: >
+    A structured list of 6-10 internship listings, each with: company name,
+    role title, location, platform (Wellfound/Internshala/etc), and a direct
+    URL. No made-up listings.
+
+company_research_task:
+  description: >
+    Using the internship listings from the previous task, research each
+    company in depth. For every company:
+    1. Visit their website and find out what they build
+    2. Search for their funding stage and team size
+    3. Look for recent news, product launches, or milestones
+    4. Identify any culture signals (blog, values page, founder posts)
+    5. Find ONE specific, interesting detail that could be referenced
+       in a personalized cold email
+    Use search queries like "[company name] funding", "[company name] news
+    2024", "[company name] crunchbase". Stick to publicly available
+    information only.
+  expected_output: >
+    A research profile for each company containing: funding stage, team size,
+    product focus, recent news or milestone, culture signals, and one notable
+    specific detail suitable for a cold email reference.
+
+fit_scoring_task:
+  description: >
+    Read the candidate's CV using the CV Reader tool (file: {cv_path}).
+    Then, for each internship listing from the search task, compute a
+    profile match score from 0 to 100 based on:
+    - Skills alignment (does the candidate have the required skills?)
+    - Domain relevance (does their background fit the company's domain?)
+    - Experience level (is their experience appropriate for the role?)
+    - Education fit (does their degree/coursework align?)
+    Be objective. A score of 80+ = strong fit. 60-79 = moderate.
+    Below 60 = weak. For each score, provide a brief reason and list
+    key strengths and gaps.
+  expected_output: >
+    A scored list of all opportunities, each with: company name, role title,
+    fit score (0-100), reasoning for the score, key strengths matched,
+    and key gaps identified.
+
+opportunity_filter_task:
+  description: >
+    Review the scored internship opportunities from the fit scoring task.
+    Apply a minimum fit score threshold of 65.
+    Keep only the opportunities with a score of 65 or above.
+    Rank them from highest score to lowest.
+    For each shortlisted opportunity, write one clear sentence explaining
+    why it made the cut.
+    If fewer than 3 opportunities meet the threshold, lower it to 55
+    and note that you did so.
+  expected_output: >
+    A ranked shortlist of opportunities scoring 65+, ordered highest to
+    lowest. Each entry includes: rank, company name, role title, fit score,
+    and one sentence justification for inclusion.
+
+outreach_decision_task:
+  description: >
+    For each company in the shortlist, decide whether cold emailing is a
+    strategically smart move. Evaluate:
+    - Company size: smaller and earlier-stage = more likely to respond
+    - Is there a named founder or hiring manager to contact?
+    - Are there signals they are open to unsolicited applications
+      (e.g. founder active on LinkedIn/Twitter, no formal recruiter listed)?
+    - Is the company too large or corporate for cold emails to work?
+    Output a clear REACH OUT or DO NOT REACH OUT decision per company
+    with a one-line reason. Also suggest who to contact if reaching out.
+  expected_output: >
+    A decision for each shortlisted company: REACH OUT or DO NOT REACH OUT,
+    a one-line reason, and a suggested point of contact where applicable
+    (e.g. "Founder - visible on LinkedIn", "No named contact - avoid").
+
+cold_email_task:
+  description: >
+    For every company where the outreach decision is REACH OUT, write a
+    personalized cold email. Rules:
+    1. Under 150 words total — be concise
+    2. Open with a specific, real detail about the company (from the company
+       research) — NOT a generic opener
+    3. Connect that detail to the candidate's background naturally
+    4. State clearly what you are asking for (a 15-min call, a chance to
+       contribute, an internship opportunity)
+    5. End with a simple, low-friction CTA
+    6. No "I hope this email finds you well", no "I am a passionate student",
+       no generic filler
+    Also write a specific, non-generic subject line for each email.
+  expected_output: >
+    One cold email per REACH OUT company. Each includes: company name,
+    subject line, full email body (under 150 words), and the specific
+    company detail that was referenced.
+
+report_task:
+  description: >
+    Compile all outputs from all previous tasks into a single, clean,
+    structured report that the candidate can read top to bottom and act
+    on immediately.
+    Structure the report exactly as follows:
+    # INTERNSHIP PIPELINE REPORT
+    ## SUMMARY
+    - Total listings found: X
+    - Shortlisted (score 65+): X
+    - Recommended for outreach: X
+    ## SHORTLISTED OPPORTUNITIES
+    For each shortlisted company (ranked 1 to N):
+      Rank | Company | Role | Fit Score | Outreach Decision | Reason
+    ## COLD EMAILS (READY TO SEND)
+    For each REACH OUT company:
+      Company: [name]
+      Subject: [subject line]
+      [Full email body]
+    Make it clean, scannable, and immediately actionable.
+  expected_output: >
+    A complete, formatted internship pipeline report with: a summary
+    section, the full ranked shortlist with outreach decisions, and all
+    cold emails ready to copy-paste and send.

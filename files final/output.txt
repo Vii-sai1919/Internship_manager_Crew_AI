@@ -1,0 +1,136 @@
+
+============================================================
+   INTERNSHIP FINDER & COLD EMAIL AGENT
+   Powered by CrewAI + Ollama
+============================================================
+
+Domain    : Finance / VC / Investment
+Location  : Mumbai or Remote
+Role Type : Internship
+CV File   : my_cv.pdf
+
+Starting the 7-agent pipeline...
+
++----------------------------------------------------------[CrewAIEventsBus] Sync handler error in on_crew_started: 'charmap' codec can't encode character '\U0001f680' in position 1: character maps to 
+<undefined>
++----------------------------------------------------------[CrewAIEventsBus] Sync handler error in on_task_started: 'charmap' codec can't encode character '\U0001f680' in position 1: character maps to 
+<undefined>
++----------------------------------------------------------[CrewAIEventsBus] Sync handler error in on_agent_logs_started: 'ch+-------------------------+-[---------------------CrewAIEventsBus] Sync handler error in on_tool_+----------------------------------------------------------+-[CrewAIEventsBus] Sync handler error in on_tool_usage_started: 'charmap' codec can't encode character '\U0001f680' in position 1: character maps 
+to <undefined>
+------------------------------------------------------[CrewAIEventsBus] Sync handler error in on_tool_usage_started: 'charmap' codec can't encode character '\U0001f527' in position 1: character maps 
+to <undefined>
++----------------------------------------------------------[+-CrewAIEventsBus------------------------------------------------------][32mTool search_the_internet_with_serper executed with result: {'searchParameters': {'q': 'Finance / VC / Investment internship Mumbai or Remote', 'type': 'search', 'num': 10, 'engine': 'google'}, 'organic': [{'title': '20 Venture Capital Internship Jobs and Vaca...[0m
+[32mTool search_the_internet_with_serper executed with result: {'searchParameters': {'q': 'Internship intern Mumbai or Remote 2024 2025', 'type': 'search', 'num': 10, 'engine': 'google'}, 'organic': [{'title': '6575 Internships: Summer Internships 2026 | Paid Int...[0m
+ Sync handler error in on_tool_usage_finished: 'charmap' codec can't encode character '\[35m[Finalize] todos_count=0, todos_with_results=0[0m
++-------------------------[CrewAIEventsBus] Sync handler error in on_agent_logs_execution: 'charmap' 
+codec can't encode character '\U0001f680' in position 1: char[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 'agent_execution_started' (expected 'llm_call_started')
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Request timed out.[0m
++----------------------------------------------------------+-------------------------------------------------------[[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Failed to connect to OpenAI API: Request timed out.[0m
+CrewAIEventsBus] Sync handler error in on_l+----------------------[CrewAIEventsBus] Sync handler error in on_tool_usage_started: 'charmap' codec 
+can't encode character '\U0001f527' in position 1: character maps to 
+<undefined>
+[32mTool search_the_internet_with_serper executed with result: {'searchParameters': {'q': 'Samarthya funding', 'type': 'search', 'num': 10, 'engine': 'google'}, 'organic': [{'title': 'Autism | Saamarthya Foundation, Usa', 'link': 'https://www.saamarthya.org/', 's...[0m
++-------------------------[CrewAIEven+-------------------------------------------------------[CrewAIEventsBus+-][32mTool search_the_internet_with_serper executed with result (from cache): {'Traceback (most recent call last):
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\flow\flow.py", line 2132, in kickoff
+    asyncio.get_running_loop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 1996, in _run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Li[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 'agent_execution_started' (expected 'llm_call_started')
+[CrewAIEventsBus] Warning: Event pairing mismatch. 'llm_call_failed' closed 'agent_execution_started' (expected 'llm_call_started')
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: cannot schedule new futures after shutdown[0m
+ler
+    original_handler(signum, frame)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\vighn\Downloads\files final\files final\main.py", line 53, in <module>
+    run()
+    ~~~^^
+  File "C:\Users\vighn\Downloads\files final\files final\main.py", line 37, in run
+    result = crew.kickoff(inputs=USER_INPUTS)
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\crew.py", line 1012, in kickoff
+    result = self._run_sequential_process()
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\crew.py", line 1458, in _run_sequential_process
+    return self._execute_tasks(self.tasks)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\crew.py", line 1557, in _execute_tasks
+    task_output = task.execute_sync(
+        agent=exec_data.agent,
+        context=context,
+        tools=exec_data.tools,
+    )
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\task.py", line 580, in execute_sync
+    return self._execute_core(agent, context, tools)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\task.py", line 790, in _execute_core
+    result = agent.execute_task(
+        task=self,
+        context=context,
+        tools=tools,
+    )
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\agent\core.py", line 815, in execute_task
+    result = self._execute_without_timeout(task_prompt, task)
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\agent\core.py", line 880, in _execute_without_timeout
+    invoke_result = self.agent_executor.invoke(
+        {
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\experimental\agent_executor.py", line 2675, in invoke
+    self.kickoff()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\flow\flow.py", line 2137, in kickoff
+    return asyncio.run(_run_flow())
+           ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 62, in __exit__
+    self.close()
+    ~~~~~~~~~~^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 72, in close
+    loop.run_until_complete(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        loop.shutdown_default_executor(constants.THREAD_JOIN_TIMEOUT))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 1996, in _run_once
+    event_list = self._selector.select(timeout)
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 446, in select
+    self._poll(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\vighn\AppData\Local\Programs\Python\Python313\Lib\asyncio\windows_events.py", line 775, in _poll
+    status = _overlapped.GetQueuedCompletionStatus(self._iocp, ms)
+  File "C:\Users\vighn\Downloads\files final\.venv2\Lib\site-packages\crewai\telemetry\telemetry.py", line 218, in handler
+    original_handler(signum, frame)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyboardInterrupt
