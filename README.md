@@ -2,7 +2,6 @@
 
 Initial draft of an automated internship finder/manager built with [CrewAI](https://github.com/crewAIInc/crewAI) and Python. Upload a CV and the pipeline returns top-relevant internship results pulled from the internet.
 
-> ⚠️ **Status:** Early draft. Single commit, no releases yet — expect rough edges.
 
 ## What it does
 
@@ -29,19 +28,10 @@ Initial draft of an automated internship finder/manager built with [CrewAI](http
 
 ## Setup
 
-```bash
-git clone https://github.com/Vii-sai1919/Internship_manager_Crew_AI.git
-cd Internship_manager_Crew_AI
-pip install -r requirements.txt   # add this file if it doesn't exist yet
-```
-
 Configure any required API keys / local model settings (e.g. Ollama endpoint, search tool API keys) before running.
 
 ## Usage
 
-```bash
-python <entry_point>.py   # replace with actual entry script
-```
 
 Upload a CV when prompted / via the UI, and the crew will return ranked internship matches.
 
@@ -59,6 +49,3 @@ Upload a CV when prompted / via the UI, and the crew will return ranked internsh
 - [ ] Add license
 - [ ] Rename `files final` to something that reflects the actual module structure
 
-## License
-
-Not yet specified.
